@@ -2,6 +2,12 @@ blacklist_from *.cyou
 blacklist_from *.ovh
 blacklist_from *.firebaseapp.com
 blacklist_from *.cfd
+blacklist_from *@fatberrydsp.site
+blacklist_from *.fatberrydsp.site
+blacklist_from *@fatberrydsp.com
+blacklist_from *.fatberrydsp.com
+blacklist_from *@spiritobello.com
+blacklist_from *.spiritobello.com
 blacklist_from *@aiutoazienda.it
 blacklist_from *.aiutoazienda.it
 blacklist_from *@studio-marchetti.it
@@ -314,8 +320,6 @@ blacklist_from *@cronos.house
 blacklist_from *.cronos.house
 blacklist_from *@adobeevents.com
 blacklist_from *.adobeevents.com
-blacklist_from *@lunasandals.com
-blacklist_from *.lunasandals.com
 blacklist_from *@fratellirose.shop
 blacklist_from *.fratellirose.shop
 blacklist_from *@expo-etf.com

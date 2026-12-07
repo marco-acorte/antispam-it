@@ -3,10 +3,10 @@
 # Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam 
 # campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
 # 
-# Total Domains: 1628
+# Total Domains: 1630
 # Total Emails: 214
 # Total IPs: 463869
-# Last Update: 261112T093836+0100
+# Last Update: 261207T142748+0100
 # 
 # Project website: https://github.com/marco-acorte/antispam-it/ 
 # 
@@ -26,7 +26,10 @@ require ["envelope", "fileinto", "reject"];
 
 # Blocks emails from spam domains
 if anyof (
-    envelope :domain :is "from" "aiutoazienda.it"
+    envelope :domain :is "from" "fatberrydsp.site"
+    ,envelope :domain :is "from" "fatberrydsp.com"
+    ,envelope :domain :is "from" "spiritobello.com"
+    ,envelope :domain :is "from" "aiutoazienda.it"
     ,envelope :domain :is "from" "studio-marchetti.it"
     ,envelope :domain :is "from" "demmirate.shop"
     ,envelope :domain :is "from" "humanxai.cloud"
@@ -182,7 +185,6 @@ if anyof (
     ,envelope :domain :is "from" "2p-realestate.net"
     ,envelope :domain :is "from" "cronos.house"
     ,envelope :domain :is "from" "adobeevents.com"
-    ,envelope :domain :is "from" "lunasandals.com"
     ,envelope :domain :is "from" "fratellirose.shop"
     ,envelope :domain :is "from" "expo-etf.com"
     ,envelope :domain :is "from" "bonolacenter.eu"

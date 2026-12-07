@@ -4,7 +4,7 @@
 
 lists to spam a lot of rubbish ... hand-curated to fight spammers harassing poor mailboxes .it #spamrevenge
 
-- Currently blocking **1628** domains. Last Update: **gio, 12 nov 2026 09:38:36 UTC**
+- Currently blocking **1630** domains. Last Update: **lun, 07 dic 2026 14:27:48 UTC**
 - Currently blocking **214** emails.
 - Currently blocking **463869** IP addresses.
 
