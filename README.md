@@ -4,9 +4,9 @@
 
 lists to spam a lot of rubbish ... hand-curated to fight spammers harassing poor mailboxes .it #spamrevenge
 
-- Currently blocking **1630** domains. Last Update: **lun, 07 dic 2026 14:27:48 UTC**
+- Currently blocking **1631** domains. Last Update: **mer, 09 dic 2026 19:08:38 UTC**
 - Currently blocking **214** emails.
-- Currently blocking **463869** IP addresses.
+- Currently blocking **508272** IP addresses.
 
 Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam/scam campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
 
