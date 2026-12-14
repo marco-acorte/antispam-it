@@ -278,6 +278,7 @@ if [[ "$APPLY_RULES" -eq 1 ]]; then
   echo "[INFO] Applied blocklist to ipset '$SET_NAME'" >&2
 else
   echo "[INFO] Dry mode completed (no firewall changes)." >&2
-  echo "[INFO] To apply now: sudo ipset restore < <(awk 'NR==1{print "create $SET_NAME hash:net family inet -exist"; print "flush $SET_NAME"} {if ($1 !~ /^#|^$/) print "add $SET_NAME "$1}' "$OUTPUT_FILE")" >&2
+  printf "[INFO] To apply now: sudo ipset restore < <(awk -v set_name=%q '%s' %q)\n" \
+    "$SET_NAME" 'NR==1 {print "create " set_name " hash:net family inet -exist"; print "flush " set_name} $1 !~ /^#|^$/ {print "add " set_name " " $1}' "$OUTPUT_FILE" >&2
   echo "[INFO] Then ensure iptables rule exists: sudo iptables -I INPUT -m set --match-set $SET_NAME src -j DROP" >&2
 fi
