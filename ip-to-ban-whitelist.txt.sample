@@ -8,11 +8,13 @@
 # Example:
 # 192.168.0.1
 # 10.0.0.1
+# 0.0.0.0/8 # block is reserved by ARIN, see RFC 1122. 
 # 127.0.0.1 # localhost, always safe to whitelist
 # 127.0.0.0/8 # localhost range, always safe to whitelist
 # 10.0.0.0/8 # private network range, safe to whitelist
 # 192.168.0.0/16 # private network range, safe to whitelist
 # 172.16.0.0/12 # private network range, safe to whitelist
+0.0.0.0/8
 127.0.0.1
 127.0.0.0/8
 10.0.0.0/8
