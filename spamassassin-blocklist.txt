@@ -2,6 +2,10 @@ blacklist_from *.cyou
 blacklist_from *.ovh
 blacklist_from *.firebaseapp.com
 blacklist_from *.cfd
+blacklist_from *@wdtechsoftdigital.com
+blacklist_from *.wdtechsoftdigital.com
+blacklist_from *@vaileale.com
+blacklist_from *.vaileale.com
 blacklist_from *@fatberrydsp.online
 blacklist_from *.fatberrydsp.online
 blacklist_from *@partyarts.nl
@@ -3266,6 +3270,7 @@ blacklist_from *@xu.com
 blacklist_from *.xu.com
 blacklist_from *@zekellio
 blacklist_from *.zekellio
+blacklist_from mcgrathmcgmvtea95330@gmail.com
 blacklist_from campagnedem16@libero.it
 blacklist_from tuyen.appdev@gmail.com
 blacklist_from RichardGreenU78128@outlook.com
