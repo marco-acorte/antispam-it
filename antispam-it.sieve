@@ -6,7 +6,7 @@
 # Total Domains: 1632
 # Total Emails: 214
 # Total IPs: 534579
-# Last Update: 261214T144745+0100
+# Last Update: 261215T092421+0100
 # 
 # Project website: https://github.com/marco-acorte/antispam-it/ 
 # 
