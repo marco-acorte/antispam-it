@@ -5,8 +5,8 @@
 # 
 # Total Domains: 1634
 # Total Emails: 215
-# Total IPs: 541375
-# Last Update: 261221T162516+0100
+# Total IPs: 563210
+# Last Update: 261229T171715+0100
 # 
 # Project website: https://github.com/marco-acorte/antispam-it/ 
 # 
@@ -26,7 +26,8 @@ require ["envelope", "fileinto", "reject"];
 
 # Blocks emails from spam domains
 if anyof (
-    envelope :domain :is "from" "wdtechsoftdigital.com"
+    envelope :domain :is "from" "innotecno.com"
+    ,envelope :domain :is "from" "wdtechsoftdigital.com"
     ,envelope :domain :is "from" "vaileale.com"
     ,envelope :domain :is "from" "fatberrydsp.online"
     ,envelope :domain :is "from" "partyarts.nl"
@@ -346,7 +347,6 @@ if anyof (
     ,envelope :domain :is "from" "bro-app.it"
     ,envelope :domain :is "from" "clwzxl.com"
     ,envelope :domain :is "from" "salescontents.com"
-    ,envelope :domain :is "from" "getmeyellow.com"
     ,envelope :domain :is "from" "callnme.fit"
     ,envelope :domain :is "from" "get-free-seo.com"
     ,envelope :domain :is "from" "finanza-nex.net"

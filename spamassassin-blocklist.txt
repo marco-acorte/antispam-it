@@ -2,6 +2,8 @@ blacklist_from *.cyou
 blacklist_from *.ovh
 blacklist_from *.firebaseapp.com
 blacklist_from *.cfd
+blacklist_from *@innotecno.com
+blacklist_from *.innotecno.com
 blacklist_from *@wdtechsoftdigital.com
 blacklist_from *.wdtechsoftdigital.com
 blacklist_from *@vaileale.com
@@ -642,8 +644,6 @@ blacklist_from *@clwzxl.com
 blacklist_from *.clwzxl.com
 blacklist_from *@salescontents.com
 blacklist_from *.salescontents.com
-blacklist_from *@getmeyellow.com
-blacklist_from *.getmeyellow.com
 blacklist_from *@callnme.fit
 blacklist_from *.callnme.fit
 blacklist_from *@get-free-seo.com
