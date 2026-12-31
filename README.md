@@ -57,3 +57,7 @@ You can read the detailed roadmap in [the roadmap document](docs/roadmap.md)
 ## False positives
 
 If a legitimate service is blocked, [open an issue](https://github.com/marco-acorte/antispam-it/issues/new?template=blocklist-removal.yml) with the affected hostname, list format and a brief description of the service. Omit private URLs, account details and query logs.
+
+## License
+
+This project is licensed under the [GNU GENERAL PUBLIC LICENSE](LICENSE).
