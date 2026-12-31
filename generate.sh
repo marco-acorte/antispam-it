@@ -94,6 +94,6 @@ mv antispam-domains.txt.bak antispam-domains.txt
 rm -f antispam-domains-whitelist-clean.txt
 
 # commit and push to github all the changes
-# git add .
-# git commit -m "Update blocklists ver. $version"
-# git push
+git add .
+git commit -m "Update blocklists ver. $version"
+git push
