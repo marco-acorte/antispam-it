@@ -34,4 +34,5 @@ body:
     id: evidence
     attributes:
       label: Supporting evidence
-      description: Provide any relevant public links or additional context.
+      description: Provide any relevant public links or additional context. Provide the affected hostname, list format and a brief description of the service. Omit private URLs, account details and query logs.
+
