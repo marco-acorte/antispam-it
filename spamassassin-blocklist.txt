@@ -2,6 +2,40 @@ blacklist_from *.cyou
 blacklist_from *.ovh
 blacklist_from *.firebaseapp.com
 blacklist_from *.cfd
+blacklist_from *@# ======================================================================================================
+blacklist_from *.# ======================================================================================================
+blacklist_from *@# Antispam-it | The Blocklist to trap a lot of rubbish ... hand-curated to fight spammers harassing poor mailboxes .it #spamrevenge
+blacklist_from *.# Antispam-it | The Blocklist to trap a lot of rubbish ... hand-curated to fight spammers harassing poor mailboxes .it #spamrevenge
+blacklist_from *@# Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam
+blacklist_from *.# Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam
+blacklist_from *@# campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
+blacklist_from *.# campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
+blacklist_from *@#
+blacklist_from *.#
+blacklist_from *@# Total Domains: 1634
+blacklist_from *.# Total Domains: 1634
+blacklist_from *@# Total Emails: 215
+blacklist_from *.# Total Emails: 215
+blacklist_from *@# Total IPs: 589947
+blacklist_from *.# Total IPs: 589947
+blacklist_from *@# Last Update: 261231T110737+0100
+blacklist_from *.# Last Update: 261231T110737+0100
+blacklist_from *@#
+blacklist_from *.#
+blacklist_from *@# Project website: https://github.com/marco-acorte/antispam-it/
+blacklist_from *.# Project website: https://github.com/marco-acorte/antispam-it/
+blacklist_from *@#
+blacklist_from *.#
+blacklist_from *@# Support the project with a donation: https://www.buymeacoffee.com/marcoacorte
+blacklist_from *.# Support the project with a donation: https://www.buymeacoffee.com/marcoacorte
+blacklist_from *@#
+blacklist_from *.#
+blacklist_from *@# This work is licensed under a GNU General Public License v3.0.
+blacklist_from *.# This work is licensed under a GNU General Public License v3.0.
+blacklist_from *@# ======================================================================================================
+blacklist_from *.# ======================================================================================================
+blacklist_from *@
+blacklist_from *.
 blacklist_from *@innotecno.com
 blacklist_from *.innotecno.com
 blacklist_from *@wdtechsoftdigital.com

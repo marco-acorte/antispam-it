@@ -4,9 +4,9 @@
 
 liste per mandare in spam un sacco di zozzeria... curata a mano per combattere gli spammer che tartassano povere mailbox .it #spamrevenge
 
-- Attualmente blocca **1634** domini. Ultimo aggiornamento: **mar, 29 dic 2026 17:17:15 UTC**
+- Attualmente blocca **1634** domini. Ultimo aggiornamento: **gio, 31 dic 2026 11:07:37 UTC**
 - Attualmente blocca **215** email.
-- Attualmente blocca **563210** indirizzi IP.
+- Attualmente blocca **589947** indirizzi IP.
 
 Blocca rigorosamente i domini usati dalle reti pubblicitarie, i malware, gli spam, gli scam, le statistiche e i tracker inclusi nelle campagne di phishing/malware/spam che molestano le povere caselle di posta italiane (domain.it).
 
