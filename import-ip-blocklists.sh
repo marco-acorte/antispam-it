@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Import IP blocklists from URLs or a file, extract valid IPv4/CIDR entries,
+# merge and deduplicate them, and optionally apply them to ipset + iptables.
+
 set -euo pipefail
 
 usage() {
@@ -104,7 +107,7 @@ download_url() {
 OUTPUT_FILE="ip-to-ban.txt"
 URL_FILE=""
 WHITELIST_FILE=""
-SET_NAME="antispam_ext_block"
+SET_NAME="antispam_it_ext_block"
 TIMEOUT="20"
 MERGE_EXISTING=0
 APPLY_RULES=0
@@ -186,6 +189,13 @@ trap 'rm -rf "$TMP_DIR"' EXIT
 RAW_IPS_FILE="$TMP_DIR/raw_ips.txt"
 UNIQUE_IPS_FILE="$TMP_DIR/unique_ips.txt"
 RESTORE_FILE="$TMP_DIR/ipset.restore"
+
+echo "[INFO] Starting import-ip-blocklists.sh" >&2
+echo "[INFO] Temporary working directory: $TMP_DIR" >&2
+echo "[INFO] Output file: $OUTPUT_FILE" >&2
+echo "[INFO] IP set name: $SET_NAME" >&2
+echo "[INFO] Merge existing: $MERGE_EXISTING" >&2
+echo "[INFO] Apply rules: $APPLY_RULES" >&2
 
 : > "$RAW_IPS_FILE"
 
@@ -278,7 +288,6 @@ if [[ "$APPLY_RULES" -eq 1 ]]; then
   echo "[INFO] Applied blocklist to ipset '$SET_NAME'" >&2
 else
   echo "[INFO] Dry mode completed (no firewall changes)." >&2
-  printf "[INFO] To apply now: sudo ipset restore < <(awk -v set_name=%q '%s' %q)\n" \
-    "$SET_NAME" 'NR==1 {print "create " set_name " hash:net family inet -exist"; print "flush " set_name} $1 !~ /^#|^$/ {print "add " set_name " " $1}' "$OUTPUT_FILE" >&2
+  printf "[INFO] To apply now: relaunch this script with --apply\n" >&2
   echo "[INFO] Then ensure iptables rule exists: sudo iptables -I INPUT -m set --match-set $SET_NAME src -j DROP" >&2
 fi
