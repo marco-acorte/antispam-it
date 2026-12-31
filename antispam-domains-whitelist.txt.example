@@ -3,6 +3,9 @@
 # comments can be added using the '#' symbol at the beginning of the line
 # Example:
 # example.com
+#  security related domains to whitelist
+dnsbunker.org
+nextdns.io
 # common email providers domains to whitelist
 gmail.com
 yahoo.com
