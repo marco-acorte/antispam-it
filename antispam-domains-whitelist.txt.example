@@ -1,0 +1,11 @@
+# List of domains that are whitelisted from the antispam filter
+# Each domain should be listed on a separate line
+# comments can be added using the '#' symbol at the beginning of the line
+# Example:
+# example.com
+# common email providers domains to whitelist
+gmail.com
+yahoo.com
+outlook.com
+icloud.com
+protonmail.com
