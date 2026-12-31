@@ -8,6 +8,8 @@ lists to spam a lot of rubbish ... hand-curated to fight spammers harassing poor
 - Currently blocking **215** emails.
 - Currently blocking **589947** IP addresses.
 
+Current system version: **1.2.0**. See [roadmap](docs/roadmap.md) for upcoming features and updates.
+
 Strictly blocks advertisements networks, malwares, spams, statistics & trackers included in phishing/malware/spam/scam campaign harassing poor italian (domain.it) mailboxes. Manually verified, and is updated regularly.
 
 the lists are:

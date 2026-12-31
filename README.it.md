@@ -8,6 +8,8 @@ liste per mandare in spam un sacco di zozzeria... curata a mano per combattere g
 - Attualmente blocca **215** email.
 - Attualmente blocca **589947** indirizzi IP.
 
+Versione attuale del sistema: **1.2.0**. Vedi la [roadmap](docs/roadmap.md) per le funzionalità e gli aggiornamenti futuri.
+
 Blocca rigorosamente i domini usati dalle reti pubblicitarie, i malware, gli spam, gli scam, le statistiche e i tracker inclusi nelle campagne di phishing/malware/spam che molestano le povere caselle di posta italiane (domain.it).
 
 Verificato manualmente e aggiornato regolarmente.
